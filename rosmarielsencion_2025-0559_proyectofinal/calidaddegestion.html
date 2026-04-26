@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ITLA - Calidad en la Gestión</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+
+<!-- Header -->
+    <nav class="navbar navbar-dark bg-primary py-3">
+      <div
+        class="container-fluid px-5 d-flex align-items-center justify-content-between"
+      >
+        <div class="d-flex align-items-center ms-3">
+          <img
+            src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png"
+            height="40"
+          />
+        </div>
+
+        <div class="col-md-3 col-5">
+          <div class="input-group">
+            <input
+              type="search"
+              class="form-control text-center"
+              placeholder="¿Qué quieres buscar?"
+            />
+            <button class="btn btn-danger">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center gap-3 me-3">
+          <button class="btn btn-outline-light">
+            <i class="bi bi-grid"></i>
+          </button>
+          <button class="btn btn-outline-light">
+            <i class="bi bi-globe"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Barra de navegación -->
+    <nav
+      class="navbar navbar-expand-lg bg-light py-3 border-top border-success"
+    >
+      <div class="container-fluid px-5">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuITLA"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="collapse navbar-collapse justify-content-center"
+          id="menuITLA"
+        >
+          <div class="d-flex flex-wrap justify-content-center gap-2">
+           <a class="btn btn-danger fw-semibold px-3" href="index.html" >Inicio</a>
+
+            <div class="dropdown">
+              <button
+                class="btn btn-outline-dark dropdown-toggle fw-semibold px-3"
+                data-bs-toggle="dropdown"
+                data-bs-auto-close="outside"
+              >
+                Sobre ITLA
+              </button>
+
+              <ul
+                class="dropdown-menu shadow border-0 p-2"
+                style="min-width: 200px"
+              >
+                <li>
+                  <a
+                    class="dropdown-item rounded-2 py-2"
+                    href="quienessomos.html"
+                    >Quienes somos</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2 py-2" href="historia.html"
+                    >Historia</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2 py-2" href=""
+                    >Organigrama</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2 py-2" href="rectoria.html"
+                    >Rectoría</a
+                  >
+                </li>
+
+                <li class="dropend">
+                  <a
+                    class="dropdown-item dropdown-toggle rounded-2 py-2 d-flex justify-content-between align-items-center text-danger fw-bold"
+                    href="#"
+                    data-bs-toggle="dropdown"
+                    data-bs-auto-close="outside"
+                  >
+                    Vicerrectoría
+                  </a>
+                  <ul class="dropdown-menu shadow-lg border-0 p-2 ms-0">
+                    <li>
+                      <a class="dropdown-item rounded-2 py-2" href="#"
+                        >Vicerrectoría Administrativa y Financiera</a
+                      >
+                    </li>
+                    <li>
+                      <a class="dropdown-item rounded-2 py-2" href="#"
+                        >Vicerrectoría Académica</a
+                      >
+                    </li>
+                    <li>
+                      <a class="dropdown-item rounded-2 py-2" href="#"
+                        >Vicerrectoría de Extensión y Vinculación Social</a
+                      >
+                    </li>
+                  </ul>
+                </li>
+
+                <li>
+                  <a class="dropdown-item rounded-2 py-2" href="#"
+                    >Marco legal</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2 py-2" href="#"
+                    >Normativas Académicas</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item rounded-2 py-2"
+                    href="calidaddegestion.html"
+                    >Calidad en la gestión</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <div class="dropdown">
+              <button
+                class="btn btn-outline-dark dropdown-toggle fw-semibold px-3"
+                data-bs-toggle="dropdown"
+              >
+                Oferta Académica
+              </button>
+              <ul class="dropdown-menu shadow border-0 p-2">
+                <li>
+                  <a class="dropdown-item rounded-2" href="ofertaacademica.html"
+                    >Técnico Superior</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#"
+                    >Educación Continua</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <a class="btn btn-outline-dark fw-semibold px-3">Admisiones</a>
+            <a class="btn btn-outline-dark fw-semibold px-3">Becas</a>
+
+            <div class="dropdown">
+              <button
+                class="btn btn-outline-danger dropdown-toggle fw-semibold px-3"
+                data-bs-toggle="dropdown"
+              >
+                Estudiantes
+              </button>
+              <ul class="dropdown-menu shadow border-0 p-2">
+                <li>
+                  <a class="dropdown-item rounded-2" href="#"
+                    >Residencia Académica</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#">Transporte</a>
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#">Biblioteca</a>
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#"
+                    >ILS – ITLA Language School</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#"
+                    >Bienestar Estudiantil</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#">Registro</a>
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#">Emprendetec</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="dropdown">
+              <button
+                class="btn btn-outline-danger dropdown-toggle fw-semibold px-3"
+                data-bs-toggle="dropdown"
+              >
+                Docentes
+              </button>
+              <ul class="dropdown-menu shadow border-0 p-2">
+                <li>
+                  <a class="dropdown-item rounded-2" href="cafedigital.html"
+                    >Café digital ITLA</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#">Aula Virtual</a>
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#">Campus Virtual</a>
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="gestiondocente.html"
+                    >Gestión Docente</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <a class="btn btn-outline-secondary fw-semibold px-3"
+              >ITLA Alumni</a
+            >
+            <a
+              class="btn btn-outline-secondary fw-semibold px-3"
+              href="transparencia.html"
+              >Transparencia</a
+            >
+            <a class="btn btn-outline-secondary fw-semibold px-3">Actualidad</a>
+            <a
+              class="btn btn-outline-secondary fw-semibold px-3"
+              href="contacto.html"
+              >Contactos</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Inicio -->
+
+    <section class="container-fluid p-0 position-relative shadow-sm">
+      <div class="card border-0 rounded-0 bg-dark text-white">
+        <div class="py-5 position-relative overflow-hidden">
+          <img
+            src="./img/itla.jpg"
+            class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover opacity-50"
+            alt="Edificio ITLA"
+          />
+
+          <div class="container position-relative z-1">
+            <div class="d-flex justify-content-between align-items-center py-2">
+              <div class="position-absolute start-50 translate-middle-x">
+                <h1 class="h4 fw-bold mb-0">Calidad en la Gestión</h1>
+              </div>
+
+              <nav aria-label="breadcrumb" class="ms-auto">
+                <ol class="breadcrumb mb-0 bg-transparent">
+                  <li class="breadcrumb-item">
+                    <a
+                      href="https://itla.edu.do/"
+                      class="text-primary text-decoration-none fw-bold small"
+                      >Inicio</a
+                    >
+                  </li>
+                  <li
+                    class="breadcrumb-item active text-white fw-bold small"
+                    aria-current="page"
+                  >
+                    Calidad en la Gestión
+                  </li>
+                </ol>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <section class="py-5 bg-white">
+  <div class="container">
+    
+    <div class="pt-3 ps-3 mb-5">
+      <h5 class="text-primary fw-bold mb-1 text-uppercase">Calidad en la Gestión</h5>
+      <div class="col-1 border-bottom border-danger border-4"></div>
+    </div>
+
+
+<!-- Contenido -->
+
+
+
+
+<main class="container mb-5">
+  <div class="row g-5">
+    
+    <div class="col-lg-8">
+      <section class="mb-5">
+        <p class="lead text-dark lh-base">
+          En el ITLA estamos comprometidos con la satisfacción de nuestros clientes, a través de la mejora continúa de nuestros procesos. El Departamento de Calidad en la Gestión, es el encargado del sistema de garantía interno de calidad. Vela por el cumplimiento de las políticas y procedimientos institucionales.
+        </p>
+      </section>
+
+      <h6 class="text-primary fw-bold text-uppercase mb-4 px-2">Principales actividades:</h6>
+      <div class="row g-3 mb-5">
+        <div class="col-md-6">
+          <div class="p-3 bg-white border rounded shadow-sm d-flex align-items-center h-100">
+            <i class="bi bi-check-circle-fill text-success me-3"></i> 
+            <span class="small">Seguimiento a los procesos institucionales</span>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="p-3 bg-white border rounded shadow-sm d-flex align-items-center h-100">
+            <i class="bi bi-graph-up-arrow text-primary me-3"></i> 
+            <span class="small">Mide y evalúa la satisfacción de servicios académicos</span>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="p-3 bg-white border rounded shadow-sm d-flex align-items-center h-100">
+            <i class="bi bi-person-check text-primary me-3"></i> 
+            <span class="small">Mide y evalúa la satisfacción docente</span>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="p-3 bg-white border rounded shadow-sm d-flex align-items-center h-100">
+            <i class="bi bi-chat-left-dots text-primary me-3"></i> 
+            <span class="small">Recibe y canaliza las quejas y sugerencias</span>
+          </div>
+        </div>
+      </div>
+
+      <section class="mb-5">
+        <div class="d-flex align-items-center mb-4">
+          <h6 class="text-primary fw-bold text-uppercase m-0">Certificaciones y Reconocimientos</h6>
+          <span class="badge bg-danger ms-3 px-3">ISO 9001-2015</span>
+        </div>
+
+        <div class="border-start border-2 ps-4">
+          <div class="mb-4 position-relative">
+            <i class="bi bi-trophy-fill text-warning position-absolute start-0 translate-middle-x bg-white fs-5" style="margin-left: -1.5rem;"></i>
+            <p class="small mb-1 fw-bold text-primary">Septiembre 2024</p>
+            <p class="small text-muted">Reconocimiento por trayectoria en la implementación y cumplimiento de la Carta Compromiso al Ciudadano.</p>
+          </div>
+          <div class="mb-4 position-relative">
+            <i class="bi bi-award-fill text-warning position-absolute start-0 translate-middle-x bg-white fs-5" style="margin-left: -1.5rem;"></i>
+            <p class="small mb-1 fw-bold text-primary">Junio 2024</p>
+            <p class="small text-muted">Premio MESCYT de excelencia académica, evaluación quinquenal.</p>
+          </div>
+          <div class="mb-4 position-relative">
+            <i class="bi bi-star-fill text-warning position-absolute start-0 translate-middle-x bg-white fs-5" style="margin-left: -1.5rem;"></i>
+            <p class="small mb-1 fw-bold text-primary">Noviembre 2023</p>
+            <p class="small text-muted">Reconocimiento SISMAP 3er lugar ranking trayectoria de calidad en la gestión.</p>
+          </div>
+        </div>
+        
+        <div class="row g-2 mt-3">
+          <div class="col-md-6 small"><i class="bi bi-medal text-secondary me-2"></i>Medalla de Plata - Premio Nacional 2006</div>
+          <div class="col-md-6 small"><i class="bi bi-medal text-warning me-2"></i>Medalla de Oro - Premio Nacional 2008</div>
+          <div class="col-md-6 small"><i class="bi bi-medal text-warning me-2"></i>Medalla de Oro - Premio Nacional 2009</div>
+          <div class="col-md-6 small"><i class="bi bi-medal text-warning me-2"></i>Medalla de Oro - Premio Nacional 2010</div>
+          <div class="col-12 mt-2 p-2 bg-primary bg-opacity-10 text-primary text-center rounded fw-bold small">
+            Gran Premio Nacional a la Calidad 2012
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="col-lg-4">
+      <div class="list-group shadow-sm mb-4">
+        <div class="list-group-item bg-dark text-white fw-bold small py-3">DOCUMENTACIÓN Y PLANES</div>
+        <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center py-3">
+          Plan Estratégico Institucional <i class="bi bi-arrow-right-circle text-primary"></i>
+        </a>
+        <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center py-3">
+          Mapa de Procesos <i class="bi bi-arrow-right-circle text-primary"></i>
+        </a>
+        <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center py-3">
+          Carta Compromiso al Ciudadano <i class="bi bi-arrow-right-circle text-primary"></i>
+        </a>
+      </div>
+
+      <div class="card border-0 shadow-sm rounded-4 mb-4">
+        <div class="card-body p-4 text-center">
+          <h6 class="fw-bold mb-3">Departamento de Calidad</h6>
+          <p class="small mb-2"><i class="bi bi-envelope-fill me-2 text-primary"></i>calidad@itla.edu.do</p>
+          <p class="small"><i class="bi bi-telephone-fill me-2 text-primary"></i>809-738-4852</p>
+        </div>
+      </div>
+
+      <div class="card border-0 shadow-sm rounded-4 bg-light">
+        <div class="card-body p-4">
+          <h6 class="fw-bold mb-3 small text-uppercase">Solicita más información</h6>
+          <form>
+            <input type="text" class="form-control mb-2 border-0 shadow-none small" placeholder="Nombre *">
+            <input type="email" class="form-control mb-2 border-0 shadow-none small" placeholder="Correo electrónico *">
+            <textarea class="form-control mb-3 border-0 shadow-none small" rows="3" placeholder="Comentarios"></textarea>
+            <button class="btn btn-primary w-100 rounded-pill fw-bold">Enviar Solicitud</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Footer -->
+
+    <section class="container-fluid p-0 overflow-hidden">
+      <div class="card border-0 rounded-0 bg-dark text-white">
+        <div class="ratio ratio-21x9 bg-black">
+          <img
+            src="./img/carta.webp"
+            class="object-fit-cover opacity-25"
+            alt="Banner Institucional"
+          />
+        </div>
+        <div
+          class="card-img-overlay d-flex flex-column align-items-center justify-content-center text-center"
+        >
+          <h2
+            class="h4 fw-bold mb-3 text-uppercase border-bottom border-danger border-4 pb-2"
+          >
+            Compromiso Ciudadano
+          </h2>
+          <a
+            href="https://itla.edu.do/wp-content/uploads/2025/03/CARTA-COMPROMISO-AL-CIUDADANO-ITLA-2023.pdf"
+            class="btn btn-danger btn-md rounded-pill px-5 fw-bold border-white border-2 shadow"
+          >
+            Ver Documento Oficial
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-dark text-white pt-4 pb-3">
+      <div class="container">
+        <div class="row g-4 justify-content-between">
+          <div class="col-lg-4">
+            <div class="mb-3">
+              <img
+                src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png"
+                alt="ITLA"
+                class="img-fluid w-50"
+              />
+            </div>
+            <p class="text-white-50 small">
+              Excelencia y tecnología para el futuro de la República Dominicana.
+              Formamos líderes bajo estándares internacionales.
+            </p>
+            <div class="mt-3 border-top border-secondary pt-2">
+              <span class="text-uppercase fw-bold small text-info"
+                >Sellos de Calidad:</span
+              >
+              <div class="d-flex gap-2 mt-1">
+                <span class="badge border border-info text-info rounded-1 p-1"
+                  >ISO 9001</span
+                >
+                <span class="badge border border-info text-info rounded-1 p-1"
+                  >NORTIC A2</span
+                >
+                <span class="badge border border-info text-info rounded-1 p-1"
+                  >NORTIC A3</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-4">
+            <h6 class="fw-bold text-uppercase mb-3 text-danger small">
+              Legales
+            </h6>
+            <ul class="list-unstyled">
+              <li class="mb-1">
+                <a
+                  href="https://itla.edu.do/terminos-de-uso/"
+                  class="text-white-50 text-decoration-none small"
+                  >Términos de Uso</a
+                >
+              </li>
+              <li class="mb-1">
+                <a
+                  href="https://itla.edu.do/politica-de-privacidad/"
+                  class="text-white-50 text-decoration-none small"
+                  >Privacidad</a
+                >
+              </li>
+              <li class="mb-1">
+                <a
+                  href="https://itla.edu.do/preguntas-frecuentes/"
+                  class="text-white-50 text-decoration-none small"
+                  >FAQ</a
+                >
+              </li>
+              <li class="mb-1">
+                <a
+                  href="https://transparencia.itla.edu.do/"
+                  class="text-white-50 text-decoration-none small"
+                  >Transparencia</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-8">
+            <h6 class="fw-bold text-uppercase mb-3 text-info small">
+              Contacto Directo
+            </h6>
+            <div class="d-flex mb-2 align-items-center">
+              <div
+                class="bg-primary p-2 rounded-circle me-2 d-flex align-items-center justify-content-center"
+              >
+                <i class="bi bi-telephone text-white small"></i>
+              </div>
+              <div>
+                <span class="fw-bold small">(809)-738-4852</span>
+              </div>
+            </div>
+            <div class="d-flex mb-2 align-items-center">
+              <div
+                class="bg-danger p-2 rounded-circle me-2 d-flex align-items-center justify-content-center"
+              >
+                <i class="bi bi-envelope text-white small"></i>
+              </div>
+              <div>
+                <span class="fw-bold small">info@itla.edu.do</span>
+              </div>
+            </div>
+            <p class="small text-white-50 mt-2 mb-0">
+              Autopista Las Américas, Km. 27, La Caleta.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

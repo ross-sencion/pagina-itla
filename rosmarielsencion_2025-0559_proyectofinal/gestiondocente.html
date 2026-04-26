@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITLA - Gestión Docente</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+</head>
+<body>
+    <!-- Header -->
+    <nav class="navbar navbar-dark bg-primary py-3">
+      <div
+        class="container-fluid px-5 d-flex align-items-center justify-content-between"
+      >
+        <div class="d-flex align-items-center ms-3">
+          <img
+            src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png"
+            height="40"
+          />
+        </div>
+
+        <div class="col-md-3 col-5">
+          <div class="input-group">
+            <input
+              type="search"
+              class="form-control text-center"
+              placeholder="¿Qué quieres buscar?"
+            />
+            <button class="btn btn-danger">
+              <i class="bi bi-search"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center gap-3 me-3">
+          <button class="btn btn-outline-light">
+            <i class="bi bi-grid"></i>
+          </button>
+          <button class="btn btn-outline-light">
+            <i class="bi bi-globe"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Barra de navegación -->
+    <nav
+      class="navbar navbar-expand-lg bg-light py-3 border-top border-success"
+    >
+      <div class="container-fluid px-5">
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuITLA"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="collapse navbar-collapse justify-content-center"
+          id="menuITLA"
+        >
+          <div class="d-flex flex-wrap justify-content-center gap-2">
+            <a class="btn btn-danger fw-semibold px-3" href="index.html" >Inicio</a>
+
+            <div class="dropdown">
+              <button
+                class="btn btn-outline-dark dropdown-toggle fw-semibold px-3"
+                data-bs-toggle="dropdown"
+                data-bs-auto-close="outside"
+              >
+                Sobre ITLA
+              </button>
+
+              <ul
+                class="dropdown-menu shadow border-0 p-2"
+                style="min-width: 200px"
+              >
+                <li>
+                  <a
+                    class="dropdown-item rounded-2 py-2"
+                    href="quienessomos.html"
+                    >Quienes somos</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2 py-2" href="historia.html"
+                    >Historia</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2 py-2" href=""
+                    >Organigrama</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2 py-2" href="rectoria.html"
+                    >Rectoría</a
+                  >
+                </li>
+
+                <li class="dropend">
+                  <a
+                    class="dropdown-item dropdown-toggle rounded-2 py-2 d-flex justify-content-between align-items-center text-danger fw-bold"
+                    href="#"
+                    data-bs-toggle="dropdown"
+                    data-bs-auto-close="outside"
+                  >
+                    Vicerrectoría
+                  </a>
+                  <ul class="dropdown-menu shadow-lg border-0 p-2 ms-0">
+                    <li>
+                      <a class="dropdown-item rounded-2 py-2" href="#"
+                        >Vicerrectoría Administrativa y Financiera</a
+                      >
+                    </li>
+                    <li>
+                      <a class="dropdown-item rounded-2 py-2" href="#"
+                        >Vicerrectoría Académica</a
+                      >
+                    </li>
+                    <li>
+                      <a class="dropdown-item rounded-2 py-2" href="#"
+                        >Vicerrectoría de Extensión y Vinculación Social</a
+                      >
+                    </li>
+                  </ul>
+                </li>
+
+                <li>
+                  <a class="dropdown-item rounded-2 py-2" href="#"
+                    >Marco legal</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2 py-2" href="#"
+                    >Normativas Académicas</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item rounded-2 py-2"
+                    href="calidaddegestion.html"
+                    >Calidad en la gestión</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <div class="dropdown">
+              <button
+                class="btn btn-outline-dark dropdown-toggle fw-semibold px-3"
+                data-bs-toggle="dropdown"
+              >
+                Oferta Académica
+              </button>
+              <ul class="dropdown-menu shadow border-0 p-2">
+                <li>
+                  <a class="dropdown-item rounded-2" href="ofertaacademica.html"
+                    >Técnico Superior</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#"
+                    >Educación Continua</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <a class="btn btn-outline-dark fw-semibold px-3">Admisiones</a>
+            <a class="btn btn-outline-dark fw-semibold px-3">Becas</a>
+
+            <div class="dropdown">
+              <button
+                class="btn btn-outline-danger dropdown-toggle fw-semibold px-3"
+                data-bs-toggle="dropdown"
+              >
+                Estudiantes
+              </button>
+              <ul class="dropdown-menu shadow border-0 p-2">
+                <li>
+                  <a class="dropdown-item rounded-2" href="#"
+                    >Residencia Académica</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#">Transporte</a>
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#">Biblioteca</a>
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#"
+                    >ILS – ITLA Language School</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#"
+                    >Bienestar Estudiantil</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#">Registro</a>
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#">Emprendetec</a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="dropdown">
+              <button
+                class="btn btn-outline-danger dropdown-toggle fw-semibold px-3"
+                data-bs-toggle="dropdown"
+              >
+                Docentes
+              </button>
+              <ul class="dropdown-menu shadow border-0 p-2">
+                <li>
+                  <a class="dropdown-item rounded-2" href="cafedigital.html"
+                    >Café digital ITLA</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#">Aula Virtual</a>
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="#">Campus Virtual</a>
+                </li>
+                <li>
+                  <a class="dropdown-item rounded-2" href="gestiondocente.html"
+                    >Gestión Docente</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <a class="btn btn-outline-secondary fw-semibold px-3"
+              >ITLA Alumni</a
+            >
+            <a
+              class="btn btn-outline-secondary fw-semibold px-3"
+              href="transparencia.html"
+              >Transparencia</a
+            >
+            <a class="btn btn-outline-secondary fw-semibold px-3">Actualidad</a>
+            <a
+              class="btn btn-outline-secondary fw-semibold px-3"
+              href="contacto.html"
+              >Contactos</a
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Inicio -->
+
+    <section class="container-fluid p-0 position-relative shadow-sm">
+      <div class="card border-0 rounded-0 bg-dark text-white">
+        <div class="py-5 position-relative overflow-hidden">
+          <img
+            src="./img/itla.jpg"
+            class="position-absolute top-0 start-0 w-100 h-100 object-fit-cover opacity-50"
+            alt="Edificio ITLA"
+          />
+
+          <div class="container position-relative z-1">
+            <div class="d-flex justify-content-between align-items-center py-2">
+              <div class="position-absolute start-50 translate-middle-x">
+                <h1 class="h4 fw-bold mb-0">Gestión Docente</h1>
+              </div>
+
+              <nav aria-label="breadcrumb" class="ms-auto">
+                <ol class="breadcrumb mb-0 bg-transparent">
+                  <li class="breadcrumb-item">
+                    <a
+                      href="https://itla.edu.do/"
+                      class="text-primary text-decoration-none fw-bold small"
+                      >Inicio</a
+                    >
+                  </li>
+                  <li
+                    class="breadcrumb-item active text-white fw-bold small"
+                    aria-current="page"
+                  >
+                    Gestión Docente
+                  </li>
+                </ol>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <section class="py-5 bg-white">
+  <div class="container">
+    
+    <div class="pt-3 ps-3 mb-5">
+      <h5 class="text-primary fw-bold mb-1 text-uppercase">Gestión Docente</h5>
+      <div class="col-1 border-bottom border-danger border-4"></div>
+    </div>
+
+<!-- Contenido -->
+
+
+
+<main class="container mb-5">
+  <div class="row g-5">
+    
+    <div class="col-lg-8">
+      <section class="mb-5 p-4 bg-light rounded-4 shadow-sm border-start border-primary border-4">
+        <p class="mb-0 lh-lg text-dark">
+          El Departamento de Gestión Docente es responsable de planificar, dirigir, supervisar y controlar todos los procesos relacionados con la vida laboral del personal docente, desde su ingreso a la institución. Todas las acciones se realizan conforme a las normas, políticas, procedimientos, leyes y regulaciones de la Administración Pública, con el objetivo de garantizar el cumplimiento de los fines institucionales.
+        </p>
+      </section>
+
+      <h6 class="text-primary fw-bold text-uppercase mb-4 px-2">Servicios que ofrece el departamento a los docentes:</h6>
+      
+      <div class="row g-3">
+        <div class="col-md-6">
+          <div class="card h-100 border-0 shadow-sm rounded-3">
+            <div class="card-body p-4">
+              <i class="bi bi-file-earmark-check text-danger fs-3 mb-3 d-block"></i>
+              <h6 class="fw-bold">Certificaciones laborales</h6>
+              <ul class="small text-muted ps-3 mt-3">
+                <li class="mb-2">Recepción: lunes a miércoles</li>
+                <li>Entrega: viernes de la misma semana</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card h-100 border-0 shadow-sm rounded-3">
+            <div class="card-body p-4">
+              <i class="bi bi-calculator text-danger fs-3 mb-3 d-block"></i>
+              <h6 class="fw-bold">Cartas de retención de impuestos</h6>
+              <ul class="small text-muted ps-3 mt-3">
+                <li class="mb-2">Recepción: lunes a miércoles</li>
+                <li>Entrega: viernes de la misma semana</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12">
+          <div class="card border-0 shadow-sm rounded-3 bg-white">
+            <div class="card-body p-4">
+              <h6 class="fw-bold text-primary"><i class="bi bi-info-circle-fill me-2"></i>Orientación sobre descuentos de nómina, incluyendo:</h6>
+              <div class="row mt-3 text-muted small">
+                <div class="col-md-4">● Aportes a la Seguridad Social</div>
+                <div class="col-md-4">● Descuentos por ley</div>
+                <div class="col-md-4">● Retenciones del ISR</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-4">
+      <div class="card border-0 shadow-lg rounded-4 overflow-hidden mb-4">
+        <div class="card-header bg-dark text-white py-3">
+          <h6 class="mb-0 small fw-bold text-uppercase text-center">Contacto Directo</h6>
+        </div>
+        <div class="card-body bg-white p-4">
+          <div class="d-flex align-items-center mb-3">
+            <i class="bi bi-envelope-at text-primary fs-5 me-3"></i>
+            <a href="mailto:gestiondocente@itla.edu.do" class="text-decoration-none small fw-bold">gestiondocente@itla.edu.do</a>
+          </div>
+          <div class="d-flex align-items-center mb-3">
+            <i class="bi bi-telephone text-primary fs-5 me-3"></i>
+            <div class="small">
+              <span class="d-block fw-bold">809-738-4852</span>
+              <span class="text-muted">Exts: 339, 340 y 392</span>
+            </div>
+          </div>
+          <div class="d-flex align-items-center mb-4">
+            <i class="bi bi-whatsapp text-success fs-5 me-3"></i>
+            <a href="https://wa.me/18097049541" target="_blank" class="text-decoration-none small fw-bold">WhatsApp Soporte</a>
+          </div>
+          <a href="#" class="btn btn-primary w-100 rounded-pill fw-bold shadow-sm py-2">
+            LOGIN DOCENTE <i class="bi bi-box-arrow-in-right ms-2"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="card border-0 shadow-sm rounded-4 bg-light">
+        <div class="card-body p-4">
+          <h6 class="fw-bold mb-3">Solicita más información</h6>
+          <form>
+            <input type="text" class="form-control mb-2 bg-white border-0 shadow-none small" placeholder="Nombre *">
+            <input type="email" class="form-control mb-2 bg-white border-0 shadow-none small" placeholder="Correo electrónico *">
+            <textarea class="form-control mb-3 bg-white border-0 shadow-none small" rows="3" placeholder="Comentarios"></textarea>
+            <button class="btn btn-dark w-100 rounded-pill fw-bold">Enviar Solicitud</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Footer -->
+
+    <section class="container-fluid p-0 overflow-hidden">
+      <div class="card border-0 rounded-0 bg-dark text-white">
+        <div class="ratio ratio-21x9 bg-black">
+          <img
+            src="./img/carta.webp"
+            class="object-fit-cover opacity-25"
+            alt="Banner Institucional"
+          />
+        </div>
+        <div
+          class="card-img-overlay d-flex flex-column align-items-center justify-content-center text-center"
+        >
+          <h2
+            class="h4 fw-bold mb-3 text-uppercase border-bottom border-danger border-4 pb-2"
+          >
+            Compromiso Ciudadano
+          </h2>
+          <a
+            href="https://itla.edu.do/wp-content/uploads/2025/03/CARTA-COMPROMISO-AL-CIUDADANO-ITLA-2023.pdf"
+            class="btn btn-danger btn-md rounded-pill px-5 fw-bold border-white border-2 shadow"
+          >
+            Ver Documento Oficial
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="bg-dark text-white pt-4 pb-3">
+      <div class="container">
+        <div class="row g-4 justify-content-between">
+          <div class="col-lg-4">
+            <div class="mb-3">
+              <img
+                src="https://itla.edu.do/wp-content/uploads/2025/02/logo-itla-blanco.png"
+                alt="ITLA"
+                class="img-fluid w-50"
+              />
+            </div>
+            <p class="text-white-50 small">
+              Excelencia y tecnología para el futuro de la República Dominicana.
+              Formamos líderes bajo estándares internacionales.
+            </p>
+            <div class="mt-3 border-top border-secondary pt-2">
+              <span class="text-uppercase fw-bold small text-info"
+                >Sellos de Calidad:</span
+              >
+              <div class="d-flex gap-2 mt-1">
+                <span class="badge border border-info text-info rounded-1 p-1"
+                  >ISO 9001</span
+                >
+                <span class="badge border border-info text-info rounded-1 p-1"
+                  >NORTIC A2</span
+                >
+                <span class="badge border border-info text-info rounded-1 p-1"
+                  >NORTIC A3</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-4">
+            <h6 class="fw-bold text-uppercase mb-3 text-danger small">
+              Legales
+            </h6>
+            <ul class="list-unstyled">
+              <li class="mb-1">
+                <a
+                  href="https://itla.edu.do/terminos-de-uso/"
+                  class="text-white-50 text-decoration-none small"
+                  >Términos de Uso</a
+                >
+              </li>
+              <li class="mb-1">
+                <a
+                  href="https://itla.edu.do/politica-de-privacidad/"
+                  class="text-white-50 text-decoration-none small"
+                  >Privacidad</a
+                >
+              </li>
+              <li class="mb-1">
+                <a
+                  href="https://itla.edu.do/preguntas-frecuentes/"
+                  class="text-white-50 text-decoration-none small"
+                  >FAQ</a
+                >
+              </li>
+              <li class="mb-1">
+                <a
+                  href="https://transparencia.itla.edu.do/"
+                  class="text-white-50 text-decoration-none small"
+                  >Transparencia</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-8">
+            <h6 class="fw-bold text-uppercase mb-3 text-info small">
+              Contacto Directo
+            </h6>
+            <div class="d-flex mb-2 align-items-center">
+              <div
+                class="bg-primary p-2 rounded-circle me-2 d-flex align-items-center justify-content-center"
+              >
+                <i class="bi bi-telephone text-white small"></i>
+              </div>
+              <div>
+                <span class="fw-bold small">(809)-738-4852</span>
+              </div>
+            </div>
+            <div class="d-flex mb-2 align-items-center">
+              <div
+                class="bg-danger p-2 rounded-circle me-2 d-flex align-items-center justify-content-center"
+              >
+                <i class="bi bi-envelope text-white small"></i>
+              </div>
+              <div>
+                <span class="fw-bold small">info@itla.edu.do</span>
+              </div>
+            </div>
+            <p class="small text-white-50 mt-2 mb-0">
+              Autopista Las Américas, Km. 27, La Caleta.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
